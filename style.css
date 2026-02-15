@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+}
+
+body {
+
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+    align-items: center;
+}
+
+
+.Reestar {
+    background-color: black;
+    color: white;
+    margin: 10px;
+    height: 100px;
+
+    text-align: center;
+
+}
+
+.Reestar__title {
+    display: block;
+
+    margin-bottom: 5px;
+}
+
+.Reestar__menu {
+    display: inline-block;
+    margin:2px;
+    color: slategray;
+}
+
+.container {
+    text-align: center;
+
+}
+
+.card-one,
+.card-two,
+.card-three,
+.card-four {
+    border: solid black 4px;
+    display: inline-block;
+
+
+}
+
+.card-one__image,
+.card-two__image,
+.card-three__image,
+.card-four__image {
+    width: 100%;
+    height: 100%;
+}
+
+.card-one__title,
+.card-two__title,
+.card-three__title,
+.card-four__title {
+    font-size: 14px;
+    padding: 2px;
+    margin: 1px;
+    display: block;
+}
+
+.card-one__desc,
+.card-two__desc,
+.card-three__desc,
+.card-four__desc {
+    font-size: 14px;
+
+    margin: 1px;
+    display: block;
+}
+
+.card-one__button,
+.card-two__button,
+.card-three__button,
+.card-four__button {
+    background-color: black;
+    color: white;
+    display: inline-block;
+}
+
+.contact {
+    background-color: black;
+    color: white;
+    text-align: center;
+    display: block;
+    padding: 2px;
+    margin: 5px;
+}
+
+.contact-name,
+.contact-age,
+.contact-email,
+.send {
+    display: inline-block;
+}
+
+.contact-box__1,
+.contact-box__2,
+.contact-box__3 {
+    margin: 2px;
+    padding: 1px;
+
+}
+
+.send {
+    background-color: rgb(240, 240, 27);
+    border-radius: 4px;
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.contact-age {
+    padding-left: 12px;
+}
